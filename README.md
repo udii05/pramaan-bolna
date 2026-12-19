@@ -2,6 +2,8 @@
 
 **Compliance evidence for AI voice campaigns.**
 
+**Selected among the Top 50 projects out of 2,000+ submissions at the Symphony Bolna Hackathon 2026.**
+
 Pramaan sits beside a Bolna voice campaign and does two things: it stops ineligible calls before
 they dial, and it audits every completed transcript afterwards. Every finding carries the rule, the
 clause, the verbatim quote, the audio timestamp and a hash-chained report a compliance officer can
